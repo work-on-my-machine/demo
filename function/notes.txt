@@ -1,0 +1,4 @@
+function ko call krna to overcome the explicit rewrting of code
+ function will be declared above the or before the main function 
+ 
+ 
